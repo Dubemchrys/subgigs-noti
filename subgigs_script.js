@@ -1,3 +1,18 @@
+// ==UserScript==
+// @name         SubsGigs Spot Alerts
+// @namespace    https://subsgigs-alpha.vercel.app/
+// @version      19.0.0
+// @description  Alerts when an ongoing campaign has open spots.
+// @match        https://subsgigs-alpha.vercel.app/*
+// @run-at       document-start
+// @grant        GM_notification
+// @grant        GM_registerMenuCommand
+// @grant        GM_xmlhttpRequest
+// @grant        GM_setValue
+// @grant        GM_getValue
+// @connect      kemvnhqbfaztwyhcerqh.supabase.co
+// ==/UserScript==
+
 (() => {
     'use strict';
 
